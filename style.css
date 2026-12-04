@@ -104,3 +104,12 @@ dd { margin: 0; }
   .file-grid { margin: 23px 0; gap: 13px; }
 }
 @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }
+
+.setup-feature { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); align-items:center; gap:clamp(24px,4vw,58px); margin:30px 0; }
+.setup-picture { display:block; line-height:0; border:1px solid #9db8a7; border-radius:8px; overflow:hidden; }
+.setup-picture img { width:100%; height:auto; display:block; }
+.setup-feature h3 { margin:0; font-size:clamp(24px,2.4vw,33px); line-height:1.15; }
+.setup-feature p { color:#354f40; margin:14px 0 22px; max-width:42ch; }
+.setup-feature .download-meta { display:block; font-size:14px; margin:7px 0 21px; color:#3e5a49; }
+.setup-feature .portable-link { font-weight:600; text-decoration:underline; text-underline-offset:3px; }
+@media (max-width:700px) { .setup-feature {grid-template-columns:1fr;} .setup-feature article {grid-row:1;} }
