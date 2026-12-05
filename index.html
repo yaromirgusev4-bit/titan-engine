@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#11181a">
-  <meta name="description" content="TITAN Engine 1.2 Preview для Windows. Соберите логику уровня из событий или напишите обработчики на C# и C++. Скачайте Launcher, редактор и игру «Ангар».">
-  <title>TITAN Engine 1.2 Preview — редактор игр для Windows</title>
+  <meta name="description" content="TITAN Engine для Windows. Стабильная 1.2 и 1.3 Preview с переменными и таймерами. Скачайте Launcher, редактор или готовую игру.">
+  <title>TITAN Engine 1.2 и 1.3 Preview — редактор игр для Windows</title>
   <link rel="icon" href="titan.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -26,18 +26,18 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="intro">
-          <p class="eyebrow">TITAN Engine 1.2 Preview</p>
-          <h1>Игровые события<br><em>в 3D-редакторе</em></h1>
-          <p class="lead">Свяжите кнопку с воротами, поставьте контрольную точку и нажмите F6, чтобы пройти свой уровень за титана. Логику можно собрать на схеме или написать на C# и C++.</p>
+          <p class="eyebrow">TITAN Engine · 1.2 и 1.3 Preview</p>
+          <h1>Включите генераторы.<br><em>Откройте ангар.</em></h1>
+          <p class="lead">Постройте свой уровень в стабильной 1.2 или испытайте счётчики и таймеры в 1.3 Preview. В новой игре два генератора запускают пятисекундный отсчёт. Эту логику можно менять прямо в редакторе.</p>
           <div class="actions">
-            <a class="button" href="TITAN-Launcher-1.2.0-Preview-x64.msi" download>Скачать Launcher 1.2 Preview</a>
+            <a class="button" href="TITAN-Launcher-1.2.1-x64.msi" download>Скачать TITAN Launcher</a>
             <a class="text-link" href="#downloads">Все загрузки</a>
           </div>
-          <p class="small">Предварительная версия · MSI · Windows x64</p>
+          <p class="small">Launcher 1.2.1 · MSI · Windows x64</p>
         </div>
         <figure class="shot">
-          <a href="hangar-1.2-preview.jpg"><img src="hangar-1.2-preview.jpg" width="984" height="586" alt="Бронированный титан на стартовой платформе. Впереди голубая контрольная точка и ворота ангара."></a>
-          <figcaption><strong>Ангар</strong><span>Кадр из игры</span></figcaption>
+          <a href="generators-1.3.jpg"><img src="generators-1.3.jpg" width="984" height="586" alt="Титан перед воротами ангара. На панели игры показаны два включённых генератора и оставшееся время."></a>
+          <figcaption><strong>Два генератора</strong><span>Кадр из игры</span></figcaption>
         </figure>
       </div>
     </section>
@@ -45,31 +45,32 @@
       <h2>Первый запуск</h2>
       <ol class="steps">
         <li><h3>Установите Launcher</h3><p>Откройте скачанный MSI. Чтобы запускать лаунчер с рабочего стола, оставьте включённым «Создать ярлык на рабочем столе».</p></li>
-        <li><h3>Выберите версию</h3><p>В лаунчере нажмите <b>«Установить 1.2 Preview»</b>. Подойдёт предложенная папка или другая пустая папка с коротким путём. Движок уже входит в установщик. Кнопка «С сайта · 1.1.2» загружает стабильную версию.</p></li>
-        <li><h3>Войдите в ангар</h3><p>Нажмите «Запустить». В редакторе откройте «Игровая логика» → «Открыть пример» → «Ангар — схема событий» и нажмите <kbd>F6</kbd>.</p></li>
+        <li><h3>Выберите выпуск</h3><p>Выберите <b>«1.2 — стабильная»</b> или <b>«1.3 Preview — переменные и таймеры»</b> и нажмите «Скачать и установить». Стабильная 1.2 также доступна без интернета через «Из комплекта · 1.2».</p></li>
+        <li><h3>Пройдите свой уровень</h3><p>Нажмите «Запустить». В 1.3 Preview откройте «Игровая логика» → «Открыть пример» → «Ангар — два генератора» и нажмите <kbd>F6</kbd>. К редактированию вернёт <kbd>F8</kbd>.</p></li>
       </ol>
     </section>
     <section id="game" class="game">
       <div class="wrap game-grid">
         <figure class="shot game-shot">
-          <a href="events-1.2-preview.png"><img src="events-1.2-preview.png" width="891" height="538" loading="lazy" alt="Схема событий ангара в TITAN. Пульт посылает сигнал, который открывает ворота."></a>
-          <figcaption><strong>Схема событий</strong><span>Пульт и ворота ангара</span></figcaption>
+          <a href="generator-graph-1.3.png"><img src="generator-graph-1.3.png" width="891" height="590" loading="lazy" alt="Редактор схемы с условием для счётчика и длительностью таймера."></a>
+          <figcaption><strong>Схема событий</strong><span>Счётчик и таймер</span></figcaption>
         </figure>
         <div class="game-copy">
           <p class="eyebrow">Демоигра для Windows</p>
-          <h2>Откройте ворота ангара</h2>
-          <p>Перепрыгните на голубую платформу. При падении титан вернётся к ней. За вторым разрывом подойдите к жёлтому пульту, нажмите <kbd>E</kbd> и пройдите через ворота к зелёному финишу.</p>
+          <h2>Два генератора</h2>
+          <p>Пройдите через голубую контрольную точку. У ворот нажмите <kbd>E</kbd> у жёлтого и зелёного пультов в любом порядке. Когда оба включатся, до открытия ворот останется пять секунд.</p>
           <p class="controls"><kbd>WASD</kbd> ходьба <kbd>Shift</kbd> бег <kbd>Пробел</kbd> прыжок <kbd>V</kbd> вид из шлема</p>
-          <a class="text-link" href="TITAN_Hangar_1.2_Preview_Windows_x64.zip" download>Скачать игру «Ангар» (ZIP)</a>
-          <p class="small">Распакуйте архив целиком и запустите Game.exe. В редакторе тот же уровень доступен в трёх вариантах — со схемой событий, на C# и на C++.</p>
+          <a class="text-link" href="TITAN_Generators_1.3_Preview_Windows_x64.zip" download>Скачать игру «Два генератора» (ZIP)</a>
+          <p class="small">Распакуйте архив целиком и запустите Game.exe. Для игры потребуется только Windows. Редактор и компиляторы нужны, чтобы изменить уровень и его логику.</p>
         </div>
       </div>
     </section>
     <section class="wrap specs" id="requirements">
       <div>
-        <h2>Возможности 1.2 Preview</h2>
+        <h2>Возможности движка</h2>
         <ul class="feature-list">
           <li><b>События.</b> Подключайте кнопки и контрольные точки к дверям, задавайте условия и передавайте сигналы между действиями.</li>
+          <li><b>Переменные и таймеры в 1.3 Preview.</b> Считайте нажатия, сравнивайте числа и запускайте действия через заданное время.</li>
           <li><b>C# и C++.</b> Пишите и собирайте обработчики в редакторе. У обоих языков есть готовые примеры.</li>
           <li><b>Экспорт для Windows.</b> Редактор и библиотека проектов собирают папку с Game.exe, сценой и её обработчиками.</li>
         </ul>
@@ -79,7 +80,7 @@
         <dl>
           <div><dt>Система</dt><dd>Windows 10 или 11, 64 бита</dd></div>
           <div><dt>Графика</dt><dd>Direct3D 11, уровень возможностей 10_0 или выше</dd></div>
-          <div><dt>Launcher и C#</dt><dd>.NET Framework 4.8 рекомендуется. Для пересборки C# нужен компилятор Framework x64.</dd></div>
+          <div><dt>Launcher и C#</dt><dd>.NET Framework 4.8 для Launcher. Для пересборки C# нужен компилятор Framework x64.</dd></div>
           <div><dt>Сборка C++</dt><dd>Visual Studio или Build Tools с C++ x64 и Windows SDK. Готовая демоигра запускается без компилятора.</dd></div>
         </dl>
       </div>
@@ -88,30 +89,35 @@
       <div class="wrap">
         <h2>Загрузки для Windows</h2>
         <div class="file-grid">
-          <article id="preview">
-            <h3>TITAN Engine 1.2 Preview</h3>
-            <p>Игровые события, C# и C++. Установщик включает лаунчер, движок и три примера ангара.</p>
-            <a class="button" href="TITAN-Launcher-1.2.0-Preview-x64.msi" download>Скачать установщик 1.2 Preview</a>
-            <p class="small">MSI · 3,19 МБ · Windows x64</p>
+          <article id="stable">
+            <h3>1.2 · Стабильная</h3>
+            <p>3D-редактор, события, C# и C++. При переходе с 1.1.2 лаунчер переносит ссылки на ваши проекты. Обновление устанавливается в отдельную папку.</p>
+            <a class="button" href="TITAN-Launcher-1.2.1-x64.msi" download>Скачать Launcher для Windows</a>
             <div class="file-links">
-              <a href="TITAN_Engine_1.2_Preview_Windows_x64.zip" download>Редактор 1.2 Preview (ZIP)</a>
-              <a href="TITAN_Engine_1.2_Preview_Windows_x64.titanpkg" download>Пакет 1.2 Preview для Launcher</a>
-              <a href="START_1.2_Preview_RU.txt">Инструкция 1.2 Preview</a>
+              <a href="TITAN_Engine_1.2.0_Windows_x64.zip" download>Редактор 1.2 (ZIP)</a>
+              <a href="TITAN_Engine_1.2.0_Windows_x64.titanpkg" download>Пакет 1.2 для Launcher</a>
+              <a href="TITAN_Hangar_1.2.0_Windows_x64.zip" download>Игра «Ангар» (ZIP)</a>
             </div>
           </article>
-          <article id="stable">
-            <h3>TITAN Engine 1.1.2</h3>
-            <p>Стабильный выпуск с бронированным титаном, видом из шлема и паркуром.</p>
-            <a class="button secondary" href="TITAN-Launcher-1.1.2-x64.msi" download>Скачать стабильную 1.1.2</a>
-            <p class="small">MSI · Windows x64</p>
+          <article id="preview">
+            <h3>1.3 Preview</h3>
+            <p>Восемь целых счётчиков и восемь таймеров для ваших схем. Выберите этот выпуск в лаунчере или скачайте переносной редактор.</p>
+            <a class="button secondary" href="TITAN_Engine_1.3_Preview_Windows_x64.zip" download>Скачать редактор 1.3 Preview</a>
             <div class="file-links">
-              <a href="TITAN_Engine_1.1.2_Windows_x64.zip" download>Редактор 1.1.2 (ZIP)</a>
-              <a href="TITAN_Engine_1.1.2_Windows_x64.titanpkg" download>Пакет 1.1.2 для Launcher</a>
-              <a href="TITAN_Parkour_1.1.2_Windows_x64.zip" download>Демоигра «Паркур»</a>
-              <a href="START_RU.txt">Инструкция 1.1.2</a>
+              <a href="TITAN_Engine_1.3_Preview_Windows_x64.titanpkg" download>Пакет 1.3 Preview для Launcher</a>
+              <a href="TITAN_Generators_1.3_Preview_Windows_x64.zip" download>Игра «Два генератора» (ZIP)</a>
             </div>
           </article>
         </div>
+        <p><a class="text-link" href="START_1.2_1.3_RU.txt">Инструкция по установке, обновлению и сборке своей схемы</a></p>
+        <details><summary>Предыдущие выпуски</summary><p class="file-links">
+          <a href="TITAN-Launcher-1.1.2-x64.msi" download>Launcher 1.1.2</a>
+          <a href="TITAN_Engine_1.1.2_Windows_x64.titanpkg" download>Пакет 1.1.2</a>
+          <a href="TITAN_Engine_1.1.2_Windows_x64.zip" download>Редактор 1.1.2</a>
+          <a href="TITAN_Parkour_1.1.2_Windows_x64.zip" download>Паркур</a>
+          <a href="TITAN-Launcher-1.2.0-Preview-x64.msi" download>Launcher 1.2 Preview</a>
+          <a href="TITAN_Engine_1.2_Preview_Windows_x64.zip" download>Редактор 1.2 Preview</a>
+        </p></details>
         <p class="small">Установщики без цифровой подписи издателя. Целостность скачанных файлов можно проверить по <a href="SHA256SUMS.txt">контрольным суммам SHA-256</a>.</p>
       </div>
     </section>
